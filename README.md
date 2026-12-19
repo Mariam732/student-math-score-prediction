@@ -76,15 +76,6 @@ Evaluated the model using the following regression metrics:
 - Compared actual and predicted mathematics scores using scatter plots.
 - Visualized prediction performance.
 
-## Results
-
-The model was evaluated on the testing dataset using regression evaluation metrics.
-
-| Metric | Result |
-|---|---|
-| Mean Squared Error (MSE) | To be added |
-| Root Mean Squared Error (RMSE) | To be added |
-| R-squared (R²) | To be added |
 
 ## Future Improvements
 
@@ -94,33 +85,7 @@ The model was evaluated on the testing dataset using regression evaluation metri
 - Apply hyperparameter tuning.
 - Compare different models to improve prediction performance.
 
-## How to Run the Project
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/Mariam732/student-math-score-prediction.git
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd student-math-score-prediction
-   ```
-
-3. Install the required libraries:
-
-   ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-   ```
-
-4. Open Jupyter Notebook:
-
-   ```bash
-   jupyter notebook
-   ```
-
-5. Open and run the project notebook.
 
 ## Author
 
