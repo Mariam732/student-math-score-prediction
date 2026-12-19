@@ -99,7 +99,7 @@ The model was evaluated on the testing dataset using regression evaluation metri
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/student-math-score-prediction.git
+   git clone https://github.com/Mariam732/student-math-score-prediction.git
    ```
 
 2. Navigate to the project directory:
